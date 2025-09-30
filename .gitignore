@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+.envrc
+
+# Jupyter and IPython
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Model artifacts
+models/*.joblib
+artifacts/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Others
+*.parquet
+
+# Requirements
+pip-log.txt
+
+# Test coverage
+htmlcov/
+.coverage
+.tox/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
